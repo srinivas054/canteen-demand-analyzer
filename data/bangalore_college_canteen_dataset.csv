@@ -1,0 +1,337 @@
+Date,Day,Food_Item,Quantity_Prepared,Quantity_Sold,Quantity_Wasted,Time,City
+2025-02-01,Saturday,Idli,133,129,4,Morning,Bangalore
+2025-02-01,Saturday,Dosa,139,130,9,Morning,Bangalore
+2025-02-01,Saturday,Vada,125,119,6,Morning,Bangalore
+2025-02-01,Saturday,Tea,237,225,12,Morning,Bangalore
+2025-02-01,Saturday,Coffee,157,152,5,Morning,Bangalore
+2025-02-01,Saturday,Meals,214,211,3,Lunch,Bangalore
+2025-02-01,Saturday,Fried Rice,145,131,14,Lunch,Bangalore
+2025-02-01,Saturday,Tea,228,203,25,Lunch,Bangalore
+2025-02-01,Saturday,Tea,184,169,15,Evening,Bangalore
+2025-02-01,Saturday,Coffee,180,171,9,Evening,Bangalore
+2025-02-01,Saturday,Vada,91,81,10,Evening,Bangalore
+2025-02-01,Saturday,Fried Rice,137,121,16,Evening,Bangalore
+2025-02-02,Sunday,Idli,123,105,18,Morning,Bangalore
+2025-02-02,Sunday,Dosa,121,112,9,Morning,Bangalore
+2025-02-02,Sunday,Vada,83,64,19,Morning,Bangalore
+2025-02-02,Sunday,Tea,232,216,16,Morning,Bangalore
+2025-02-02,Sunday,Coffee,141,117,24,Morning,Bangalore
+2025-02-02,Sunday,Meals,210,203,7,Lunch,Bangalore
+2025-02-02,Sunday,Fried Rice,108,107,1,Lunch,Bangalore
+2025-02-02,Sunday,Tea,243,232,11,Lunch,Bangalore
+2025-02-02,Sunday,Tea,225,211,14,Evening,Bangalore
+2025-02-02,Sunday,Coffee,194,178,16,Evening,Bangalore
+2025-02-02,Sunday,Vada,93,74,19,Evening,Bangalore
+2025-02-02,Sunday,Fried Rice,133,109,24,Evening,Bangalore
+2025-02-03,Monday,Idli,134,121,13,Morning,Bangalore
+2025-02-03,Monday,Dosa,142,130,12,Morning,Bangalore
+2025-02-03,Monday,Vada,129,107,22,Morning,Bangalore
+2025-02-03,Monday,Tea,177,161,16,Morning,Bangalore
+2025-02-03,Monday,Coffee,152,132,20,Morning,Bangalore
+2025-02-03,Monday,Meals,155,144,11,Lunch,Bangalore
+2025-02-03,Monday,Fried Rice,141,138,3,Lunch,Bangalore
+2025-02-03,Monday,Tea,242,224,18,Lunch,Bangalore
+2025-02-03,Monday,Tea,244,226,18,Evening,Bangalore
+2025-02-03,Monday,Coffee,196,186,10,Evening,Bangalore
+2025-02-03,Monday,Vada,144,134,10,Evening,Bangalore
+2025-02-03,Monday,Fried Rice,98,89,9,Evening,Bangalore
+2025-02-04,Tuesday,Idli,121,120,1,Morning,Bangalore
+2025-02-04,Tuesday,Dosa,116,92,24,Morning,Bangalore
+2025-02-04,Tuesday,Vada,102,95,7,Morning,Bangalore
+2025-02-04,Tuesday,Tea,239,223,16,Morning,Bangalore
+2025-02-04,Tuesday,Coffee,133,108,25,Morning,Bangalore
+2025-02-04,Tuesday,Meals,149,138,11,Lunch,Bangalore
+2025-02-04,Tuesday,Fried Rice,140,125,15,Lunch,Bangalore
+2025-02-04,Tuesday,Tea,179,164,15,Lunch,Bangalore
+2025-02-04,Tuesday,Tea,180,174,6,Evening,Bangalore
+2025-02-04,Tuesday,Coffee,191,174,17,Evening,Bangalore
+2025-02-04,Tuesday,Vada,86,65,21,Evening,Bangalore
+2025-02-04,Tuesday,Fried Rice,110,97,13,Evening,Bangalore
+2025-02-05,Wednesday,Idli,127,122,5,Morning,Bangalore
+2025-02-05,Wednesday,Dosa,127,125,2,Morning,Bangalore
+2025-02-05,Wednesday,Vada,81,60,21,Morning,Bangalore
+2025-02-05,Wednesday,Tea,227,205,22,Morning,Bangalore
+2025-02-05,Wednesday,Coffee,129,118,11,Morning,Bangalore
+2025-02-05,Wednesday,Meals,175,150,25,Lunch,Bangalore
+2025-02-05,Wednesday,Fried Rice,117,102,15,Lunch,Bangalore
+2025-02-05,Wednesday,Tea,151,131,20,Lunch,Bangalore
+2025-02-05,Wednesday,Tea,218,193,25,Evening,Bangalore
+2025-02-05,Wednesday,Coffee,179,175,4,Evening,Bangalore
+2025-02-05,Wednesday,Vada,98,80,18,Evening,Bangalore
+2025-02-05,Wednesday,Fried Rice,134,114,20,Evening,Bangalore
+2025-02-06,Thursday,Idli,150,129,21,Morning,Bangalore
+2025-02-06,Thursday,Dosa,110,88,22,Morning,Bangalore
+2025-02-06,Thursday,Vada,124,99,25,Morning,Bangalore
+2025-02-06,Thursday,Tea,194,188,6,Morning,Bangalore
+2025-02-06,Thursday,Coffee,151,131,20,Morning,Bangalore
+2025-02-06,Thursday,Meals,169,160,9,Lunch,Bangalore
+2025-02-06,Thursday,Fried Rice,130,123,7,Lunch,Bangalore
+2025-02-06,Thursday,Tea,220,213,7,Lunch,Bangalore
+2025-02-06,Thursday,Tea,161,157,4,Evening,Bangalore
+2025-02-06,Thursday,Coffee,186,161,25,Evening,Bangalore
+2025-02-06,Thursday,Vada,135,115,20,Evening,Bangalore
+2025-02-06,Thursday,Fried Rice,122,97,25,Evening,Bangalore
+2025-02-07,Friday,Idli,148,145,3,Morning,Bangalore
+2025-02-07,Friday,Dosa,95,90,5,Morning,Bangalore
+2025-02-07,Friday,Vada,117,100,17,Morning,Bangalore
+2025-02-07,Friday,Tea,182,157,25,Morning,Bangalore
+2025-02-07,Friday,Coffee,125,104,21,Morning,Bangalore
+2025-02-07,Friday,Meals,140,118,22,Lunch,Bangalore
+2025-02-07,Friday,Fried Rice,139,128,11,Lunch,Bangalore
+2025-02-07,Friday,Tea,218,201,17,Lunch,Bangalore
+2025-02-07,Friday,Tea,231,227,4,Evening,Bangalore
+2025-02-07,Friday,Coffee,146,130,16,Evening,Bangalore
+2025-02-07,Friday,Vada,133,114,19,Evening,Bangalore
+2025-02-07,Friday,Fried Rice,156,132,24,Evening,Bangalore
+2025-02-08,Saturday,Idli,138,137,1,Morning,Bangalore
+2025-02-08,Saturday,Dosa,127,105,22,Morning,Bangalore
+2025-02-08,Saturday,Vada,113,89,24,Morning,Bangalore
+2025-02-08,Saturday,Tea,206,197,9,Morning,Bangalore
+2025-02-08,Saturday,Coffee,128,117,11,Morning,Bangalore
+2025-02-08,Saturday,Meals,170,168,2,Lunch,Bangalore
+2025-02-08,Saturday,Fried Rice,157,132,25,Lunch,Bangalore
+2025-02-08,Saturday,Tea,220,217,3,Lunch,Bangalore
+2025-02-08,Saturday,Tea,154,150,4,Evening,Bangalore
+2025-02-08,Saturday,Coffee,166,141,25,Evening,Bangalore
+2025-02-08,Saturday,Vada,94,76,18,Evening,Bangalore
+2025-02-08,Saturday,Fried Rice,140,137,3,Evening,Bangalore
+2025-02-09,Sunday,Idli,150,136,14,Morning,Bangalore
+2025-02-09,Sunday,Dosa,88,71,17,Morning,Bangalore
+2025-02-09,Sunday,Vada,94,70,24,Morning,Bangalore
+2025-02-09,Sunday,Tea,175,153,22,Morning,Bangalore
+2025-02-09,Sunday,Coffee,139,114,25,Morning,Bangalore
+2025-02-09,Sunday,Meals,195,174,21,Lunch,Bangalore
+2025-02-09,Sunday,Fried Rice,115,91,24,Lunch,Bangalore
+2025-02-09,Sunday,Tea,169,152,17,Lunch,Bangalore
+2025-02-09,Sunday,Tea,193,171,22,Evening,Bangalore
+2025-02-09,Sunday,Coffee,147,133,14,Evening,Bangalore
+2025-02-09,Sunday,Vada,141,120,21,Evening,Bangalore
+2025-02-09,Sunday,Fried Rice,93,80,13,Evening,Bangalore
+2025-02-10,Monday,Idli,148,128,20,Morning,Bangalore
+2025-02-10,Monday,Dosa,95,84,11,Morning,Bangalore
+2025-02-10,Monday,Vada,149,125,24,Morning,Bangalore
+2025-02-10,Monday,Tea,231,206,25,Morning,Bangalore
+2025-02-10,Monday,Coffee,146,132,14,Morning,Bangalore
+2025-02-10,Monday,Meals,197,196,1,Lunch,Bangalore
+2025-02-10,Monday,Fried Rice,97,89,8,Lunch,Bangalore
+2025-02-10,Monday,Tea,217,192,25,Lunch,Bangalore
+2025-02-10,Monday,Tea,226,207,19,Evening,Bangalore
+2025-02-10,Monday,Coffee,122,120,2,Evening,Bangalore
+2025-02-10,Monday,Vada,107,107,0,Evening,Bangalore
+2025-02-10,Monday,Fried Rice,125,112,13,Evening,Bangalore
+2025-02-11,Tuesday,Idli,149,140,9,Morning,Bangalore
+2025-02-11,Tuesday,Dosa,132,113,19,Morning,Bangalore
+2025-02-11,Tuesday,Vada,105,81,24,Morning,Bangalore
+2025-02-11,Tuesday,Tea,193,172,21,Morning,Bangalore
+2025-02-11,Tuesday,Coffee,141,124,17,Morning,Bangalore
+2025-02-11,Tuesday,Meals,141,131,10,Lunch,Bangalore
+2025-02-11,Tuesday,Fried Rice,98,91,7,Lunch,Bangalore
+2025-02-11,Tuesday,Tea,188,186,2,Lunch,Bangalore
+2025-02-11,Tuesday,Tea,235,221,14,Evening,Bangalore
+2025-02-11,Tuesday,Coffee,179,157,22,Evening,Bangalore
+2025-02-11,Tuesday,Vada,138,118,20,Evening,Bangalore
+2025-02-11,Tuesday,Fried Rice,126,103,23,Evening,Bangalore
+2025-02-12,Wednesday,Idli,106,84,22,Morning,Bangalore
+2025-02-12,Wednesday,Dosa,128,111,17,Morning,Bangalore
+2025-02-12,Wednesday,Vada,144,119,25,Morning,Bangalore
+2025-02-12,Wednesday,Tea,197,176,21,Morning,Bangalore
+2025-02-12,Wednesday,Coffee,179,178,1,Morning,Bangalore
+2025-02-12,Wednesday,Meals,197,178,19,Lunch,Bangalore
+2025-02-12,Wednesday,Fried Rice,129,129,0,Lunch,Bangalore
+2025-02-12,Wednesday,Tea,237,222,15,Lunch,Bangalore
+2025-02-12,Wednesday,Tea,231,223,8,Evening,Bangalore
+2025-02-12,Wednesday,Coffee,166,147,19,Evening,Bangalore
+2025-02-12,Wednesday,Vada,141,117,24,Evening,Bangalore
+2025-02-12,Wednesday,Fried Rice,120,115,5,Evening,Bangalore
+2025-02-13,Thursday,Idli,123,109,14,Morning,Bangalore
+2025-02-13,Thursday,Dosa,117,105,12,Morning,Bangalore
+2025-02-13,Thursday,Vada,133,109,24,Morning,Bangalore
+2025-02-13,Thursday,Tea,196,184,12,Morning,Bangalore
+2025-02-13,Thursday,Coffee,199,177,22,Morning,Bangalore
+2025-02-13,Thursday,Meals,159,145,14,Lunch,Bangalore
+2025-02-13,Thursday,Fried Rice,150,144,6,Lunch,Bangalore
+2025-02-13,Thursday,Tea,174,159,15,Lunch,Bangalore
+2025-02-13,Thursday,Tea,189,181,8,Evening,Bangalore
+2025-02-13,Thursday,Coffee,122,108,14,Evening,Bangalore
+2025-02-13,Thursday,Vada,81,57,24,Evening,Bangalore
+2025-02-13,Thursday,Fried Rice,156,135,21,Evening,Bangalore
+2025-02-14,Friday,Idli,95,88,7,Morning,Bangalore
+2025-02-14,Friday,Dosa,88,68,20,Morning,Bangalore
+2025-02-14,Friday,Vada,132,126,6,Morning,Bangalore
+2025-02-14,Friday,Tea,164,155,9,Morning,Bangalore
+2025-02-14,Friday,Coffee,153,144,9,Morning,Bangalore
+2025-02-14,Friday,Meals,173,168,5,Lunch,Bangalore
+2025-02-14,Friday,Fried Rice,135,124,11,Lunch,Bangalore
+2025-02-14,Friday,Tea,190,189,1,Lunch,Bangalore
+2025-02-14,Friday,Tea,204,186,18,Evening,Bangalore
+2025-02-14,Friday,Coffee,177,167,10,Evening,Bangalore
+2025-02-14,Friday,Vada,148,127,21,Evening,Bangalore
+2025-02-14,Friday,Fried Rice,141,118,23,Evening,Bangalore
+2025-02-15,Saturday,Idli,108,92,16,Morning,Bangalore
+2025-02-15,Saturday,Dosa,132,127,5,Morning,Bangalore
+2025-02-15,Saturday,Vada,113,104,9,Morning,Bangalore
+2025-02-15,Saturday,Tea,212,204,8,Morning,Bangalore
+2025-02-15,Saturday,Coffee,121,111,10,Morning,Bangalore
+2025-02-15,Saturday,Meals,141,138,3,Lunch,Bangalore
+2025-02-15,Saturday,Fried Rice,133,114,19,Lunch,Bangalore
+2025-02-15,Saturday,Tea,247,237,10,Lunch,Bangalore
+2025-02-15,Saturday,Tea,225,224,1,Evening,Bangalore
+2025-02-15,Saturday,Coffee,131,131,0,Evening,Bangalore
+2025-02-15,Saturday,Vada,87,73,14,Evening,Bangalore
+2025-02-15,Saturday,Fried Rice,119,113,6,Evening,Bangalore
+2025-02-16,Sunday,Idli,139,125,14,Morning,Bangalore
+2025-02-16,Sunday,Dosa,149,144,5,Morning,Bangalore
+2025-02-16,Sunday,Vada,90,66,24,Morning,Bangalore
+2025-02-16,Sunday,Tea,189,172,17,Morning,Bangalore
+2025-02-16,Sunday,Coffee,197,175,22,Morning,Bangalore
+2025-02-16,Sunday,Meals,163,154,9,Lunch,Bangalore
+2025-02-16,Sunday,Fried Rice,97,89,8,Lunch,Bangalore
+2025-02-16,Sunday,Tea,184,172,12,Lunch,Bangalore
+2025-02-16,Sunday,Tea,233,217,16,Evening,Bangalore
+2025-02-16,Sunday,Coffee,165,140,25,Evening,Bangalore
+2025-02-16,Sunday,Vada,122,107,15,Evening,Bangalore
+2025-02-16,Sunday,Fried Rice,153,151,2,Evening,Bangalore
+2025-02-17,Monday,Idli,131,107,24,Morning,Bangalore
+2025-02-17,Monday,Dosa,121,106,15,Morning,Bangalore
+2025-02-17,Monday,Vada,138,114,24,Morning,Bangalore
+2025-02-17,Monday,Tea,229,223,6,Morning,Bangalore
+2025-02-17,Monday,Coffee,136,117,19,Morning,Bangalore
+2025-02-17,Monday,Meals,206,181,25,Lunch,Bangalore
+2025-02-17,Monday,Fried Rice,91,83,8,Lunch,Bangalore
+2025-02-17,Monday,Tea,218,214,4,Lunch,Bangalore
+2025-02-17,Monday,Tea,173,162,11,Evening,Bangalore
+2025-02-17,Monday,Coffee,121,96,25,Evening,Bangalore
+2025-02-17,Monday,Vada,90,76,14,Evening,Bangalore
+2025-02-17,Monday,Fried Rice,153,150,3,Evening,Bangalore
+2025-02-18,Tuesday,Idli,95,74,21,Morning,Bangalore
+2025-02-18,Tuesday,Dosa,93,75,18,Morning,Bangalore
+2025-02-18,Tuesday,Vada,101,99,2,Morning,Bangalore
+2025-02-18,Tuesday,Tea,217,207,10,Morning,Bangalore
+2025-02-18,Tuesday,Coffee,172,163,9,Morning,Bangalore
+2025-02-18,Tuesday,Meals,180,176,4,Lunch,Bangalore
+2025-02-18,Tuesday,Fried Rice,101,79,22,Lunch,Bangalore
+2025-02-18,Tuesday,Tea,198,195,3,Lunch,Bangalore
+2025-02-18,Tuesday,Tea,172,169,3,Evening,Bangalore
+2025-02-18,Tuesday,Coffee,140,134,6,Evening,Bangalore
+2025-02-18,Tuesday,Vada,134,130,4,Evening,Bangalore
+2025-02-18,Tuesday,Fried Rice,155,139,16,Evening,Bangalore
+2025-02-19,Wednesday,Idli,138,124,14,Morning,Bangalore
+2025-02-19,Wednesday,Dosa,87,71,16,Morning,Bangalore
+2025-02-19,Wednesday,Vada,131,125,6,Morning,Bangalore
+2025-02-19,Wednesday,Tea,180,174,6,Morning,Bangalore
+2025-02-19,Wednesday,Coffee,121,118,3,Morning,Bangalore
+2025-02-19,Wednesday,Meals,154,133,21,Lunch,Bangalore
+2025-02-19,Wednesday,Fried Rice,91,79,12,Lunch,Bangalore
+2025-02-19,Wednesday,Tea,150,145,5,Lunch,Bangalore
+2025-02-19,Wednesday,Tea,199,177,22,Evening,Bangalore
+2025-02-19,Wednesday,Coffee,144,127,17,Evening,Bangalore
+2025-02-19,Wednesday,Vada,98,85,13,Evening,Bangalore
+2025-02-19,Wednesday,Fried Rice,152,130,22,Evening,Bangalore
+2025-02-20,Thursday,Idli,115,99,16,Morning,Bangalore
+2025-02-20,Thursday,Dosa,116,109,7,Morning,Bangalore
+2025-02-20,Thursday,Vada,87,63,24,Morning,Bangalore
+2025-02-20,Thursday,Tea,212,197,15,Morning,Bangalore
+2025-02-20,Thursday,Coffee,123,120,3,Morning,Bangalore
+2025-02-20,Thursday,Meals,179,177,2,Lunch,Bangalore
+2025-02-20,Thursday,Fried Rice,142,130,12,Lunch,Bangalore
+2025-02-20,Thursday,Tea,191,182,9,Lunch,Bangalore
+2025-02-20,Thursday,Tea,169,166,3,Evening,Bangalore
+2025-02-20,Thursday,Coffee,151,149,2,Evening,Bangalore
+2025-02-20,Thursday,Vada,144,128,16,Evening,Bangalore
+2025-02-20,Thursday,Fried Rice,139,115,24,Evening,Bangalore
+2025-02-21,Friday,Idli,90,73,17,Morning,Bangalore
+2025-02-21,Friday,Dosa,106,99,7,Morning,Bangalore
+2025-02-21,Friday,Vada,143,134,9,Morning,Bangalore
+2025-02-21,Friday,Tea,218,196,22,Morning,Bangalore
+2025-02-21,Friday,Coffee,156,144,12,Morning,Bangalore
+2025-02-21,Friday,Meals,146,144,2,Lunch,Bangalore
+2025-02-21,Friday,Fried Rice,115,107,8,Lunch,Bangalore
+2025-02-21,Friday,Tea,195,190,5,Lunch,Bangalore
+2025-02-21,Friday,Tea,156,155,1,Evening,Bangalore
+2025-02-21,Friday,Coffee,145,134,11,Evening,Bangalore
+2025-02-21,Friday,Vada,124,102,22,Evening,Bangalore
+2025-02-21,Friday,Fried Rice,129,121,8,Evening,Bangalore
+2025-02-22,Saturday,Idli,130,124,6,Morning,Bangalore
+2025-02-22,Saturday,Dosa,150,125,25,Morning,Bangalore
+2025-02-22,Saturday,Vada,124,109,15,Morning,Bangalore
+2025-02-22,Saturday,Tea,210,200,10,Morning,Bangalore
+2025-02-22,Saturday,Coffee,127,111,16,Morning,Bangalore
+2025-02-22,Saturday,Meals,180,177,3,Lunch,Bangalore
+2025-02-22,Saturday,Fried Rice,113,106,7,Lunch,Bangalore
+2025-02-22,Saturday,Tea,201,193,8,Lunch,Bangalore
+2025-02-22,Saturday,Tea,205,192,13,Evening,Bangalore
+2025-02-22,Saturday,Coffee,137,113,24,Evening,Bangalore
+2025-02-22,Saturday,Vada,93,73,20,Evening,Bangalore
+2025-02-22,Saturday,Fried Rice,128,110,18,Evening,Bangalore
+2025-02-23,Sunday,Idli,142,135,7,Morning,Bangalore
+2025-02-23,Sunday,Dosa,112,97,15,Morning,Bangalore
+2025-02-23,Sunday,Vada,91,86,5,Morning,Bangalore
+2025-02-23,Sunday,Tea,174,168,6,Morning,Bangalore
+2025-02-23,Sunday,Coffee,187,181,6,Morning,Bangalore
+2025-02-23,Sunday,Meals,212,207,5,Lunch,Bangalore
+2025-02-23,Sunday,Fried Rice,104,81,23,Lunch,Bangalore
+2025-02-23,Sunday,Tea,232,223,9,Lunch,Bangalore
+2025-02-23,Sunday,Tea,225,209,16,Evening,Bangalore
+2025-02-23,Sunday,Coffee,153,132,21,Evening,Bangalore
+2025-02-23,Sunday,Vada,95,91,4,Evening,Bangalore
+2025-02-23,Sunday,Fried Rice,146,127,19,Evening,Bangalore
+2025-02-24,Monday,Idli,147,136,11,Morning,Bangalore
+2025-02-24,Monday,Dosa,142,132,10,Morning,Bangalore
+2025-02-24,Monday,Vada,111,86,25,Morning,Bangalore
+2025-02-24,Monday,Tea,241,219,22,Morning,Bangalore
+2025-02-24,Monday,Coffee,177,162,15,Morning,Bangalore
+2025-02-24,Monday,Meals,143,125,18,Lunch,Bangalore
+2025-02-24,Monday,Fried Rice,138,131,7,Lunch,Bangalore
+2025-02-24,Monday,Tea,166,164,2,Lunch,Bangalore
+2025-02-24,Monday,Tea,226,201,25,Evening,Bangalore
+2025-02-24,Monday,Coffee,179,161,18,Evening,Bangalore
+2025-02-24,Monday,Vada,126,106,20,Evening,Bangalore
+2025-02-24,Monday,Fried Rice,119,98,21,Evening,Bangalore
+2025-02-25,Tuesday,Idli,114,108,6,Morning,Bangalore
+2025-02-25,Tuesday,Dosa,122,115,7,Morning,Bangalore
+2025-02-25,Tuesday,Vada,97,93,4,Morning,Bangalore
+2025-02-25,Tuesday,Tea,193,181,12,Morning,Bangalore
+2025-02-25,Tuesday,Coffee,163,143,20,Morning,Bangalore
+2025-02-25,Tuesday,Meals,164,148,16,Lunch,Bangalore
+2025-02-25,Tuesday,Fried Rice,120,110,10,Lunch,Bangalore
+2025-02-25,Tuesday,Tea,185,172,13,Lunch,Bangalore
+2025-02-25,Tuesday,Tea,242,229,13,Evening,Bangalore
+2025-02-25,Tuesday,Coffee,186,176,10,Evening,Bangalore
+2025-02-25,Tuesday,Vada,90,85,5,Evening,Bangalore
+2025-02-25,Tuesday,Fried Rice,152,145,7,Evening,Bangalore
+2025-02-26,Wednesday,Idli,105,98,7,Morning,Bangalore
+2025-02-26,Wednesday,Dosa,142,140,2,Morning,Bangalore
+2025-02-26,Wednesday,Vada,83,82,1,Morning,Bangalore
+2025-02-26,Wednesday,Tea,222,207,15,Morning,Bangalore
+2025-02-26,Wednesday,Coffee,160,135,25,Morning,Bangalore
+2025-02-26,Wednesday,Meals,209,203,6,Lunch,Bangalore
+2025-02-26,Wednesday,Fried Rice,140,120,20,Lunch,Bangalore
+2025-02-26,Wednesday,Tea,176,169,7,Lunch,Bangalore
+2025-02-26,Wednesday,Tea,212,188,24,Evening,Bangalore
+2025-02-26,Wednesday,Coffee,145,126,19,Evening,Bangalore
+2025-02-26,Wednesday,Vada,132,108,24,Evening,Bangalore
+2025-02-26,Wednesday,Fried Rice,101,83,18,Evening,Bangalore
+2025-02-27,Thursday,Idli,135,116,19,Morning,Bangalore
+2025-02-27,Thursday,Dosa,102,99,3,Morning,Bangalore
+2025-02-27,Thursday,Vada,149,142,7,Morning,Bangalore
+2025-02-27,Thursday,Tea,207,206,1,Morning,Bangalore
+2025-02-27,Thursday,Coffee,183,177,6,Morning,Bangalore
+2025-02-27,Thursday,Meals,182,168,14,Lunch,Bangalore
+2025-02-27,Thursday,Fried Rice,113,93,20,Lunch,Bangalore
+2025-02-27,Thursday,Tea,247,232,15,Lunch,Bangalore
+2025-02-27,Thursday,Tea,180,163,17,Evening,Bangalore
+2025-02-27,Thursday,Coffee,148,141,7,Evening,Bangalore
+2025-02-27,Thursday,Vada,150,149,1,Evening,Bangalore
+2025-02-27,Thursday,Fried Rice,137,115,22,Evening,Bangalore
+2025-02-28,Friday,Idli,82,63,19,Morning,Bangalore
+2025-02-28,Friday,Dosa,129,119,10,Morning,Bangalore
+2025-02-28,Friday,Vada,128,116,12,Morning,Bangalore
+2025-02-28,Friday,Tea,163,146,17,Morning,Bangalore
+2025-02-28,Friday,Coffee,197,172,25,Morning,Bangalore
+2025-02-28,Friday,Meals,194,181,13,Lunch,Bangalore
+2025-02-28,Friday,Fried Rice,151,140,11,Lunch,Bangalore
+2025-02-28,Friday,Tea,185,179,6,Lunch,Bangalore
+2025-02-28,Friday,Tea,237,224,13,Evening,Bangalore
+2025-02-28,Friday,Coffee,191,178,13,Evening,Bangalore
+2025-02-28,Friday,Vada,97,93,4,Evening,Bangalore
+2025-02-28,Friday,Fried Rice,108,95,13,Evening,Bangalore
